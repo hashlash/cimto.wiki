@@ -52,7 +52,8 @@ Problemset payload:
     "select_problems": [
         1531,
         53,
-        135,
+        135
+    ],
     "new-problems": [
         {
             "description": "new problem description"
