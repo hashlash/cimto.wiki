@@ -2,6 +2,11 @@ When creating a problemset, user could choose to pick an existing problem to be 
 
 ## Implementation
 
+Considerations:
+- Numbering
+- Draft / unpublished problemsets / problems
+- Problem origin: uneditable
+
 ### Allow mixed data type for problemset's problems
 
 Problemset payload:
@@ -37,3 +42,26 @@ Problemset payload:
 ```
 
 We can also create problems bulk creation endpoint which then return the created id of the new problems to make it easier.
+
+### Different field for select existing and create new problems (least preferred)
+
+Problemset payload:
+
+```json
+{
+    "select_problems": [
+        1531,
+        53,
+        135,
+    "new-problems": [
+        {
+            "description": "new problem description"
+        },
+        {
+            "description": "create new problem instead choose existing one"
+        }
+    ]
+}
+```
+
+Seems like a bad design, but it could work.
