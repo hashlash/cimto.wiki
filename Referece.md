@@ -13,3 +13,9 @@ Not found yet.
 ### Database schema
 
 https://moodledev.io/docs/apis/core/dml/database-schema
+
+## Canvas
+
+### API docs
+
+https://canvas.instructure.com/doc/api/
