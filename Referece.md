@@ -6,6 +6,8 @@ https://edx.readthedocs.io/projects/edx-partner-course-staff/en/latest/exercises
 
 ### API Docs
 
+https://courses.edx.org/api-docs/
+
 ### Database schema
 
 Not found yet.
